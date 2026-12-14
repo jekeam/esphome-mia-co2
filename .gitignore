@@ -1,0 +1,12 @@
+secrets.yaml
+secrets.yml
+.env
+.esphome/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.log
+*.zip
+*.bak
+*.local.yaml
