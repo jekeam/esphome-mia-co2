@@ -1,5 +1,7 @@
 # Mia · ESPHome CO₂ monitor
 
+**[MIA R5 · Printable doghouse enclosure](enclosure/R5/README.en.md)** — TEST MODEL · 3MF, STL and assembly guide.
+
 [Инструкция на русском](README.ru.md)
 
 Mia is an animated poodle who reacts to the CO₂ level in the room. She tilts her head as CO₂ rises, pants when it gets stuffy, and curls up at night. The clock, temperature, humidity and CO₂ reading stay visible in every scene.
