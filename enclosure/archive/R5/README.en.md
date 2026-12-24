@@ -1,9 +1,9 @@
 > [!WARNING]
 > **TEST MODEL R5.** The meshes and slicing have been checked. A complete physical build of R5 is still unverified. A display cracked while fitting an earlier prototype. Stop if the glass binds.
 
-# MIA R5 · Doghouse clock and CO₂ monitor enclosure
+# Archive · MIA R5 · Doghouse clock and CO₂ monitor enclosure
 
-[Русский](README.md) · [Download 3MF](https://github.com/jekeam/esphome-mia-co2/releases/download/mia-r5-test/Mia-R5.3mf) · [Rotate the model](https://jekeam.github.io/esphome-mia-co2/) · [STL](STL/) · [Firmware](../../README.md) · [Personal use only](LICENSE.md)
+[Русский](README.md) · [Download 3MF](https://github.com/jekeam/esphome-mia-co2/releases/download/mia-r5-test/Mia-R5.3mf) · [Rotate the model](https://jekeam.github.io/esphome-mia-co2/) · [STL](STL/) · [Firmware](../../../README.md) · [Personal use only](LICENSE.md)
 
 ![Rendered views of the enclosure](media/Mia-R5.png)
 

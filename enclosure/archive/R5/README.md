@@ -1,9 +1,9 @@
 > [!WARNING]
 > **ТЕСТОВАЯ МОДЕЛЬ R5.** Геометрия и нарезка проверены программно. Полная сборка этой версии на реальных деталях ещё не проверена. На одном из ранних прототипов при установке треснул экран. Если стекло заедает, остановитесь и проверьте посадку.
 
-# MIA R5 · Домик для часов и монитора CO₂
+# Archive · MIA R5 · Домик для часов и монитора CO₂
 
-[English](README.en.md) · [Скачать 3MF](https://github.com/jekeam/esphome-mia-co2/releases/download/mia-r5-test/Mia-R5.3mf) · [Вращать модель](https://jekeam.github.io/esphome-mia-co2/) · [STL](STL/) · [Прошивка](../../README.ru.md) · [Условия использования](LICENSE.md)
+[English](README.en.md) · [Скачать 3MF](https://github.com/jekeam/esphome-mia-co2/releases/download/mia-r5-test/Mia-R5.3mf) · [Вращать модель](https://jekeam.github.io/esphome-mia-co2/) · [STL](STL/) · [Прошивка](../../../README.ru.md) · [Условия использования](LICENSE.md)
 
 ![Рендер MIA R5 с прямым экраном](media/Mia-R5.png)
 

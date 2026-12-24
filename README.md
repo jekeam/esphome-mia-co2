@@ -1,6 +1,8 @@
 # Mia · ESPHome CO₂ monitor
 
-**[MIA R5 · Printable doghouse enclosure](enclosure/R5/README.en.md)** — TEST MODEL · 3MF, STL and assembly guide.
+**[Mia R6.9 · Enclosure under development. Build plate glue is required for printing.](enclosure/R6.9/README.en.md)**
+
+![Mia R6.9](enclosure/R6.9/media/01.png)
 
 [Инструкция на русском](README.ru.md)
 
