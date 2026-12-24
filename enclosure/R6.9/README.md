@@ -1,6 +1,6 @@
 # Mia R6.9 · GeekMagicClock + SCD41
 
-[English](README.en.md) · [3MF](test_ok-default0Mia-R6.9.3mf) · [ESPHome](../../README.ru.md) · [TODO](TODO.md) · [Архив](../archive/R5/README.md) · [Условия использования](LICENSE.md)
+[English](README.en.md) · [3MF](test_ok-default0Mia-R6.9.3mf) · [ESPHome](../../README.ru.md) · [TODO](TODO.md) · [Условия использования](LICENSE.md)
 
 **Мия R6.9 — тестовая модель в разработке. При печати обязательно используйте клей для печатного стола, совместимый с вашей пластиной и пластиком.**
 

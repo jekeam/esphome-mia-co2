@@ -1,6 +1,6 @@
 # Mia R6.9 · GeekMagicClock + SCD41
 
-[Русский](README.md) · [3MF](test_ok-default0Mia-R6.9.3mf) · [ESPHome](../../README.md) · [TODO](TODO.md) · [Archive](../archive/R5/README.en.md) · [License](LICENSE.md)
+[Русский](README.md) · [3MF](test_ok-default0Mia-R6.9.3mf) · [ESPHome](../../README.md) · [TODO](TODO.md) · [License](LICENSE.md)
 
 **Mia R6.9 is a test enclosure under development. Always apply build plate glue compatible with your plate and filament before printing.**
 
