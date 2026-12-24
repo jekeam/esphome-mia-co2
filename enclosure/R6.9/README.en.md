@@ -14,7 +14,19 @@ Lower the display into the front recess with the ribbon pointing down. Viewed fr
 
 Slide the PCB into the lower rails. Fit the SCD41 on edge with its membrane facing the air channel. Check USB plug clearance. Slide the back down, fit the roof from above, insert the chimney cap and screw in the four feet.
 
-The display bar can be hard to fit. The roof and chimney may shift forward and back, the feet turn easily and USB clearance is tight. The sensor mount and front overhang are also under review.
+## Planned improvements
+
+Building the prototype revealed seven things I’d like to improve. These changes are still pending in R6.9.
+
+- **Display.** The retaining bar is hard to insert. Try a removable frame that slides in from above and holds the display by its edges without pressing on the glass.
+- **Roof.** Eliminate front-to-back play while keeping the roof easy to fit from above.
+- **Chimney cap.** Adjust the fit so the cap stays steady even after repeated removal and refitting.
+- **SCD41 sensor.** Try a removable rear mount to make wiring easier while keeping the air channel clear.
+- **Feet.** Tighten the thread fit slightly so the feet stay adjustable by hand and hold their setting when the clock is moved.
+- **PCB and USB.** Raise the rear edge of the board slightly to leave clearance under the USB plug.
+- **Front overhang.** Shorten it slightly to make the paw more visible while keeping the angled sides.
+
+## Photos
 
 Prototype photos were retouched with AI. Fine details may vary.
 
